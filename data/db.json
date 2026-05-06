@@ -1,0 +1,23 @@
+{
+  "gallinas": [
+    {
+      "id": 1,
+      "nombre": "Gallina Roja",
+      "edad": 2
+    }
+  ],
+  "produccion": [
+    {
+      "id": 1,
+      "huevos": 5,
+      "fecha": "2026-01-01"
+    }
+  ],
+  "ventas": [
+    {
+      "id": 1,
+      "cliente": "Juan",
+      "cantidad": 30
+    }
+  ]
+}
